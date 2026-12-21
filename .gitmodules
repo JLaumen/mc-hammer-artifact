@@ -1,0 +1,3 @@
+[submodule "mc-hammer"]
+	path = mc-hammer
+	url = https://github.com/JLaumen/mc-hammer.git

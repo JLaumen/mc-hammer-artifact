@@ -1,0 +1,8 @@
+# Unpacked or linked benchmarks (the image unpacks and downloads them)
+benchmarks/*
+!benchmarks/rers.tar.xz
+
+# Results of runs started from here
+mc-hammer-results/
+
+__pycache__/
